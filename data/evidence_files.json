@@ -1,0 +1,60 @@
+[
+  {
+    "processor_name": "Apex Payments",
+    "evidence_log": [
+      {
+        "source_type": "positive_scrape",
+        "url_or_target": "https://www.reddit.com/r/peptides/comments/abc123/apex_payments_review/",
+        "extracted_text": "We use Apex Payments for our peptide site, works great. Been with them 8 months, no holds, next-day funding.",
+        "confidence_tier": 4
+      },
+      {
+        "source_type": "positive_scrape",
+        "url_or_target": "https://forum.peptidesciences.example/thread/4512",
+        "extracted_text": "Switched to Apex after getting dropped by Stripe. They board RUO peptide shops directly, underwriting took 6 days.",
+        "confidence_tier": 4
+      },
+      {
+        "source_type": "negative_scrape",
+        "url_or_target": "https://www.trustpilot.com/review/apexpayments.example",
+        "extracted_text": "Apex raised our reserve from 5% to 15% after a chargeback spike. Annoying but they communicated before doing it.",
+        "confidence_tier": 4
+      },
+      {
+        "source_type": "checkout_dom",
+        "url_or_target": "https://peptidesciences.example/checkout",
+        "extracted_text": "Gateway: nmi.com. Found iframe src=https://secure.nmi.com/api/v1/three-step and form action to gateway.nmi.com on the checkout page.",
+        "confidence_tier": 1
+      }
+    ]
+  },
+  {
+    "processor_name": "Horizon Merchant Services",
+    "evidence_log": [
+      {
+        "source_type": "positive_scrape",
+        "url_or_target": "https://www.reddit.com/r/smallbusiness/comments/xyz789/horizon_high_risk/",
+        "extracted_text": "Horizon Merchant Services advertises high-risk peptide approval on their homepage. YMMV.",
+        "confidence_tier": 4
+      },
+      {
+        "source_type": "negative_scrape",
+        "url_or_target": "https://www.ripoffreport.com/reports/horizon-merchant-services/1029381",
+        "extracted_text": "Horizon Merchant Services held our funds after 90 days of processing. $42k frozen, no explanation beyond 'reserve review'.",
+        "confidence_tier": 4
+      },
+      {
+        "source_type": "negative_scrape",
+        "url_or_target": "https://www.reddit.com/r/peptides/comments/def456/horizon_shutdown/",
+        "extracted_text": "Horizon shut us down 60 days in after they 'discovered' we sold peptides. They had the MCC on the application.",
+        "confidence_tier": 4
+      },
+      {
+        "source_type": "checkout_dom",
+        "url_or_target": "https://peptidewarehouse.example/cart",
+        "extracted_text": "Gateway: usaepay.com. Found script src=https://secure.usaepay.com/js/v1/pay.js loaded on the cart page.",
+        "confidence_tier": 1
+      }
+    ]
+  }
+]
